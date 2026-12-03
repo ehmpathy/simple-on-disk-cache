@@ -1,12 +1,13 @@
 import { promises as fs } from 'fs';
 
-import { asCacheUri } from '../directory/asCacheUri';
-import { asLocalVersionToken } from '../envelope/asLocalVersionToken';
-import { asParsedEnvelope } from '../envelope/asParsedEnvelope';
-import { asValueFromEnvelope } from '../envelope/asValueFromEnvelope';
-import { getExpiresAtMseFromEnvelope } from '../envelope/getExpiresAtMseFromEnvelope';
-import { warnCorruptEnvelope } from '../envelope/warnCorruptEnvelope';
-import { asErrorCode } from '../error/asErrorCode';
+import { asCacheUri } from '@/src/domain.operations/directory/asCacheUri';
+import { asLocalVersionToken } from '@/src/domain.operations/envelope/asLocalVersionToken';
+import { asParsedEnvelope } from '@/src/domain.operations/envelope/asParsedEnvelope';
+import { asValueFromEnvelope } from '@/src/domain.operations/envelope/asValueFromEnvelope';
+import { getExpiresAtMseFromEnvelope } from '@/src/domain.operations/envelope/getExpiresAtMseFromEnvelope';
+import { warnCorruptEnvelope } from '@/src/domain.operations/envelope/warnCorruptEnvelope';
+import { asErrorCode } from '@/src/domain.operations/error/asErrorCode';
+
 import type { SourceEntry } from './SourceEntry';
 
 /**

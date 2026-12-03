@@ -1,4 +1,4 @@
-import type { SimpleOnDiskCacheCloudAdapter } from '../../../domain.objects/SimpleOnDiskCacheCloudAdapter';
+import type { SimpleOnDiskCacheCloudAdapter } from '@/src/domain.objects/SimpleOnDiskCacheCloudAdapter';
 
 /**
  * invoke the adapter's get method, dispatches to either namespace or direct function style

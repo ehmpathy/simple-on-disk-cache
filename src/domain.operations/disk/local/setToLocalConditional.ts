@@ -1,7 +1,8 @@
-import type { DirectoryToPersistTo } from '../../../domain.objects/DirectoryToPersistTo';
-import type { SimpleCacheCondition } from '../../../domain.objects/SimpleCacheCondition';
-import { assertConditionMet } from '../../condition/assertConditionMet';
-import { getSourceVersion } from '../getSourceVersion';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+import type { SimpleCacheCondition } from '@/src/domain.objects/SimpleCacheCondition';
+import { assertConditionMet } from '@/src/domain.operations/condition/assertConditionMet';
+import { getSourceVersion } from '@/src/domain.operations/disk/getSourceVersion';
+
 import { asLocalLockPath } from './lock/asLocalLockPath';
 import { withLocalKeyLock } from './lock/withLocalKeyLock';
 import { setLocalAtomic } from './setLocalAtomic';

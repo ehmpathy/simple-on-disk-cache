@@ -1,6 +1,7 @@
 import { asHashSha256 } from 'hash-fns';
 
-import type { CacheEnvelope } from '../../domain.objects/CacheEnvelope';
+import type { CacheEnvelope } from '@/src/domain.objects/CacheEnvelope';
+
 import { asCanonicalValue } from './asCanonicalValue';
 
 /**

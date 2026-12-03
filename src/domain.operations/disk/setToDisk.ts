@@ -1,9 +1,10 @@
-import type { DirectoryToPersistTo } from '../../domain.objects/DirectoryToPersistTo';
-import { RESERVED_CACHE_KEY_FOR_VALID_KEYS } from '../../domain.objects/RESERVED_CACHE_KEY_FOR_VALID_KEYS';
-import { asCacheUri } from '../directory/asCacheUri';
-import { isCloudDirectory } from '../directory/isCloudDirectory';
-import { isLocalDirectory } from '../directory/isLocalDirectory';
-import { throwDirectoryUnsupported } from '../directory/throwDirectoryUnsupported';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+import { RESERVED_CACHE_KEY_FOR_VALID_KEYS } from '@/src/domain.objects/RESERVED_CACHE_KEY_FOR_VALID_KEYS';
+import { asCacheUri } from '@/src/domain.operations/directory/asCacheUri';
+import { isCloudDirectory } from '@/src/domain.operations/directory/isCloudDirectory';
+import { isLocalDirectory } from '@/src/domain.operations/directory/isLocalDirectory';
+import { throwDirectoryUnsupported } from '@/src/domain.operations/directory/throwDirectoryUnsupported';
+
 import { asLocalLockPath } from './local/lock/asLocalLockPath';
 import { withLocalKeyLock } from './local/lock/withLocalKeyLock';
 import { setLocalAtomic } from './local/setLocalAtomic';

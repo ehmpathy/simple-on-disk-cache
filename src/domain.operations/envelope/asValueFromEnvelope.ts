@@ -1,4 +1,4 @@
-import type { CacheEnvelope } from '../../domain.objects/CacheEnvelope';
+import type { CacheEnvelope } from '@/src/domain.objects/CacheEnvelope';
 
 /**
  * derive the string value a cache read returns from an envelope — the ONE owner of the

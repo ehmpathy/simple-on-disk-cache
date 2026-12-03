@@ -1,6 +1,6 @@
 import { promises as fs } from 'fs';
 
-import { asErrorCode } from '../../error/asErrorCode';
+import { asErrorCode } from '@/src/domain.operations/error/asErrorCode';
 
 /**
  * unlink a file, tolerant only of an absent target (ENOENT); rethrow every other error

@@ -1,5 +1,5 @@
-import { RESERVED_CACHE_KEY_FOR_VALID_KEYS } from '../../domain.objects/RESERVED_CACHE_KEY_FOR_VALID_KEYS';
-import { ReservedOnDiskCacheKeyError } from '../../domain.objects/ReservedOnDiskCacheKeyError';
+import { RESERVED_CACHE_KEY_FOR_VALID_KEYS } from '@/src/domain.objects/RESERVED_CACHE_KEY_FOR_VALID_KEYS';
+import { ReservedOnDiskCacheKeyError } from '@/src/domain.objects/ReservedOnDiskCacheKeyError';
 
 /**
  * .what = throw ReservedOnDiskCacheKeyError if a caller uses the key the cache reserves for its own

@@ -1,4 +1,5 @@
-import type { DirectoryToPersistTo } from '../../domain.objects/DirectoryToPersistTo';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+
 import { getSourceStateForCondition } from './getSourceStateForCondition';
 
 /**

@@ -1,6 +1,6 @@
 import { UnexpectedCodePathError } from 'helpful-errors';
 
-import type { DirectoryToPersistTo } from '../../domain.objects/DirectoryToPersistTo';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
 
 /**
  * fail loud when a directory is neither a local nor a cloud disk — the shared exhaustive-else

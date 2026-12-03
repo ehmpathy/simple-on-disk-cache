@@ -1,9 +1,10 @@
+**/.claude/scheduled_tasks*
 *.bak.*
 *.local.json
 *.log
 *.tsbuildinfo
-src/__tmp_acceptance*/
 .agent/.cache/
+.agent/.notes/
 .artifact
 .cache/
 .env
@@ -16,6 +17,8 @@ src/__tmp_acceptance*/
 .yalc
 coverage
 dist
+src/__tmp_acceptance*/
 node_modules
 !.test*/**/node_modules
 !.test*/**/node_modules/**
+!.agent/.actors/actor.via.repo=ambient/

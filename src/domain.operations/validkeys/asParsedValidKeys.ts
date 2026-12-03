@@ -1,4 +1,4 @@
-import type { KeyWithMetadata } from '../../domain.objects/KeyWithMetadata';
+import type { KeyWithMetadata } from '@/src/domain.objects/KeyWithMetadata';
 
 /**
  * parse the serialized valid-keys record into its typed list form

@@ -1,4 +1,5 @@
-import type { CacheEnvelope } from '../../domain.objects/CacheEnvelope';
+import type { CacheEnvelope } from '@/src/domain.objects/CacheEnvelope';
+
 import { asValueFromEnvelope } from './asValueFromEnvelope';
 
 /**

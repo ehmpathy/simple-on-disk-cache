@@ -1,4 +1,4 @@
-import { SimpleCacheConditionError } from '../../domain.objects/SimpleCacheConditionError';
+import { SimpleCacheConditionError } from '@/src/domain.objects/SimpleCacheConditionError';
 
 /**
  * a cross-package-safe type guard for a cache condition failure

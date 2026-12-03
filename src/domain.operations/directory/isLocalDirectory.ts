@@ -1,4 +1,4 @@
-import type { DirectoryToPersistTo } from '../../domain.objects/DirectoryToPersistTo';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
 
 /**
  * narrow a directory to the local-disk variant (the machine filesystem)
