@@ -1,4 +1,4 @@
-import type { KeyWithMetadata } from '../../domain.objects/KeyWithMetadata';
+import type { KeyWithMetadata } from '@/src/domain.objects/KeyWithMetadata';
 
 /**
  * serialize the valid-keys list into the string form stored on the reserved record

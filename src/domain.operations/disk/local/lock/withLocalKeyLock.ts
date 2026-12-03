@@ -2,9 +2,10 @@ import { randomUUID } from 'crypto';
 import { promises as fs } from 'fs';
 import { UnexpectedCodePathError } from 'helpful-errors';
 
-import { getMseNow } from '../../../../utils/getMseNow';
-import { asErrorCode } from '../../../error/asErrorCode';
-import { delTolerantOfAbsent } from '../delTolerantOfAbsent';
+import { delTolerantOfAbsent } from '@/src/domain.operations/disk/local/delTolerantOfAbsent';
+import { asErrorCode } from '@/src/domain.operations/error/asErrorCode';
+import { getMseNow } from '@/src/utils/getMseNow';
+
 import { genLockExclusive } from './genLockExclusive';
 
 /**

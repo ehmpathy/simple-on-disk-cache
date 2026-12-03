@@ -1,4 +1,4 @@
-import type { CacheEnvelope } from '../../domain.objects/CacheEnvelope';
+import type { CacheEnvelope } from '@/src/domain.objects/CacheEnvelope';
 
 /**
  * .what = the logical-presence expiry of an already-parsed cache envelope

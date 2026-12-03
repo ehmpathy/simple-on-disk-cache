@@ -1,6 +1,7 @@
 import { given, then, when } from 'test-fns';
 
-import { SimpleCacheConditionError as RealSimpleCacheConditionError } from '../../domain.objects/SimpleCacheConditionError';
+import { SimpleCacheConditionError as RealSimpleCacheConditionError } from '@/src/domain.objects/SimpleCacheConditionError';
+
 import { isSimpleCacheConditionError } from './isSimpleCacheConditionError';
 
 // a stand-in for another package's structurally-identical copy of the class — with-simple-cache

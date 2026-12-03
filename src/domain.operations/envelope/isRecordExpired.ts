@@ -1,4 +1,4 @@
-import { getMseNow } from '../../utils/getMseNow';
+import { getMseNow } from '@/src/utils/getMseNow';
 
 /**
  * a utility function to decide whether a record is valid

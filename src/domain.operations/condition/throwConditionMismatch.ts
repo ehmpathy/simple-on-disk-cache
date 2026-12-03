@@ -1,5 +1,5 @@
-import type { SimpleCacheCondition } from '../../domain.objects/SimpleCacheCondition';
-import { SimpleCacheConditionError } from '../../domain.objects/SimpleCacheConditionError';
+import type { SimpleCacheCondition } from '@/src/domain.objects/SimpleCacheCondition';
+import { SimpleCacheConditionError } from '@/src/domain.objects/SimpleCacheConditionError';
 
 /**
  * .what = throw the canonical "version mismatch" compare-and-set conflict error

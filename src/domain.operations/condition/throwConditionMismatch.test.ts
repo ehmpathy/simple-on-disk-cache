@@ -1,4 +1,5 @@
-import { SimpleCacheConditionError } from '../../domain.objects/SimpleCacheConditionError';
+import { SimpleCacheConditionError } from '@/src/domain.objects/SimpleCacheConditionError';
+
 import { throwConditionMismatch } from './throwConditionMismatch';
 
 /**

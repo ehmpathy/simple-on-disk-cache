@@ -1,4 +1,5 @@
-import type { SimpleCacheCondition } from '../../domain.objects/SimpleCacheCondition';
+import type { SimpleCacheCondition } from '@/src/domain.objects/SimpleCacheCondition';
+
 import { throwConditionAbsent } from './throwConditionAbsent';
 import { throwConditionMismatch } from './throwConditionMismatch';
 

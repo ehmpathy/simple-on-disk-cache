@@ -1,6 +1,6 @@
 import { type IsoDuration, toMilliseconds } from 'iso-time';
 
-import { getMseNow } from '../../utils/getMseNow';
+import { getMseNow } from '@/src/utils/getMseNow';
 
 /**
  * compute the expiry timestamp (ms since epoch) for a cache write

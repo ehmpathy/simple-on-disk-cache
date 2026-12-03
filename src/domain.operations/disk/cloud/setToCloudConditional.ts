@@ -1,8 +1,9 @@
-import type { DirectoryToPersistTo } from '../../../domain.objects/DirectoryToPersistTo';
-import type { SimpleCacheCondition } from '../../../domain.objects/SimpleCacheCondition';
-import type { SimpleOnDiskCacheCloudAdapter } from '../../../domain.objects/SimpleOnDiskCacheCloudAdapter';
-import { isSimpleCacheConditionError } from '../../condition/isSimpleCacheConditionError';
-import { isPreconditionFailure } from '../../error/isPreconditionFailure';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+import type { SimpleCacheCondition } from '@/src/domain.objects/SimpleCacheCondition';
+import type { SimpleOnDiskCacheCloudAdapter } from '@/src/domain.objects/SimpleOnDiskCacheCloudAdapter';
+import { isSimpleCacheConditionError } from '@/src/domain.operations/condition/isSimpleCacheConditionError';
+import { isPreconditionFailure } from '@/src/domain.operations/error/isPreconditionFailure';
+
 import { reconcileCloudPreconditionFailure } from './reconcileCloudPreconditionFailure';
 import { setToAdapterConditional } from './setToAdapterConditional';
 
