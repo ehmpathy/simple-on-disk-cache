@@ -1,0 +1,14 @@
+slug: 'drive-fix-lazy-directory'
+source: 'peer:human'
+status:
+  choice: 'blocked'
+  reason: '1.vision arrived, all self + peer reviews clear; awaits human approval: rhx route.stone.set --stone 1.vision --as approved'
+why:
+  ask: 'hi, please drive'
+  purpose: 'the wisher wants the fix-lazy-directory route driven toward a released patch of simple-on-disk-cache'
+  benefit: 'createCache does no i/o at build, so module-scope consumers like svc-jobs deploy clean'
+what:
+  outcome: 'each route stone passed through its guards: vision, execution, verification'
+how:
+  task: 'drive 1.vision to arrival and its review gates; await human approval; then drive 5.1 execution and 5.3 verification'
+  gate: 'rhx route.drive reports no next stone'

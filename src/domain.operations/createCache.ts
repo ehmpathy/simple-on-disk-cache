@@ -1,10 +1,9 @@
-import { promises as fs } from 'fs';
 import type { IsoDuration } from 'iso-time';
 import { createCache as createInMemoryCache } from 'simple-in-memory-cache';
 import { withNot } from 'type-fns';
 import { genBottleneck } from 'with-bottleneck';
 
-import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+import type { DirectoryToPersistToInput } from '@/src/domain.objects/DirectoryToPersistTo';
 import type { KeyWithMetadata } from '@/src/domain.objects/KeyWithMetadata';
 import { RESERVED_CACHE_KEY_FOR_VALID_KEYS } from '@/src/domain.objects/RESERVED_CACHE_KEY_FOR_VALID_KEYS';
 import type { SimpleCacheCondition } from '@/src/domain.objects/SimpleCacheCondition';
@@ -12,8 +11,7 @@ import type { SimpleOnDiskCache } from '@/src/domain.objects/SimpleOnDiskCache';
 import type { SimpleOnDiskCacheConsistency } from '@/src/domain.objects/SimpleOnDiskCacheConsistency';
 
 import { assertConditionMet } from './condition/assertConditionMet';
-import { getDirectoryToPersistTo } from './directory/getDirectoryToPersistTo';
-import { isLocalDirectory } from './directory/isLocalDirectory';
+import { asLazyDirectoryToPersistTo } from './directory/asLazyDirectoryToPersistTo';
 import { getSourceStateForCondition } from './disk/getSourceStateForCondition';
 import { getSourceVersion } from './disk/getSourceVersion';
 import { setToDisk } from './disk/setToDisk';
@@ -40,7 +38,7 @@ export const createCache = ({
   /**
    * .what = the directory into which to persist the cache
    */
-  directory: DirectoryToPersistTo | (() => Promise<DirectoryToPersistTo>);
+  directory: DirectoryToPersistToInput;
 
   /**
    * .what = how long to keep items cached until they expire, by default
@@ -53,19 +51,13 @@ export const createCache = ({
    */
   consistency?: SimpleOnDiskCacheConsistency;
 }): SimpleOnDiskCache => {
-  // derive the directory AND ensure it exists before any op — every get/set awaits this same
-  // promise, so the mkdir is guaranteed complete before the first read/write. folding the mkdir into
-  // the awaited promise (not a fire-and-forget `void …then`) removes the order-dependent race where a
-  // first write could land before the directory was created.
-  const promiseDirectoryToPersistTo =
-    (async (): Promise<DirectoryToPersistTo> => {
-      const directoryToPersistTo = await getDirectoryToPersistTo(
-        directoryToPersistToInput,
-      );
-      if (isLocalDirectory(directoryToPersistTo))
-        await fs.mkdir(directoryToPersistTo.local.path, { recursive: true });
-      return directoryToPersistTo;
-    })();
+  // read the directory lazily: the build calls no getter and does no i/o, so a cache declared at
+  // module load is safe to import where runtime config is absent. the first op reads the directory
+  // (and creates the local tier) once; every op awaits that one read, so the mkdir lands before the
+  // first read or write. a failed read surfaces on the op that needed it, and the next op retries.
+  const getDirectory = asLazyDirectoryToPersistTo({
+    directory: directoryToPersistToInput,
+  });
 
   // serialize this instance's valid-keys writes to at most one at a time (within one machine),
   // to prevent a corrupted key file on a mounted directory + same-machine read-modify-write races.
@@ -108,7 +100,7 @@ export const createCache = ({
 
     // save to the source — conditionally (put-if-absent / compare-and-set) when a condition is
     // set, else an unconditional last-writer-wins write
-    const directoryToPersistTo = await promiseDirectoryToPersistTo;
+    const directoryToPersistTo = await getDirectory();
     await (condition
       ? setToDiskConditional({
           directory: directoryToPersistTo,
@@ -137,7 +129,7 @@ export const createCache = ({
    */
   const get = async (key: string): Promise<string | undefined> => {
     assertIsValidOnDiskCacheKey({ key });
-    const directoryToPersistTo = await promiseDirectoryToPersistTo;
+    const directoryToPersistTo = await getDirectory();
 
     // read the value through the shared source pipeline (tier-dispatch → parse → corrupt-as-absent
     // + warn → expiry → value), but with version:false — a plain get needs only the value, so it skips
@@ -357,7 +349,7 @@ export const createCache = ({
     // both is atomic: no write can land between a version check and a value read to return a value
     // past the just-checked version (the prior two-read TOCTOU is gone).
     if (options?.condition) {
-      const directoryToPersistTo = await promiseDirectoryToPersistTo;
+      const directoryToPersistTo = await getDirectory();
       const { found, value: valueFromSource } =
         await getSourceStateForCondition({
           directory: directoryToPersistTo,
@@ -448,7 +440,7 @@ export const createCache = ({
   const version = async (key: string): Promise<string | undefined> => {
     assertIsValidOnDiskCacheKey({ key });
     assertIsNotReservedCacheKey({ key }); // reject the internal sentinel at the public boundary
-    const directoryToPersistTo = await promiseDirectoryToPersistTo;
+    const directoryToPersistTo = await getDirectory();
     return getSourceVersion({ directory: directoryToPersistTo, key });
   };
 

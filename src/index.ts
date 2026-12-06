@@ -1,4 +1,7 @@
-export type { DirectoryToPersistTo } from './domain.objects/DirectoryToPersistTo';
+export type {
+  DirectoryToPersistTo,
+  DirectoryToPersistToInput,
+} from './domain.objects/DirectoryToPersistTo';
 export { InvalidOnDiskCacheKeyError } from './domain.objects/InvalidOnDiskCacheKeyError';
 export { ReservedOnDiskCacheKeyError } from './domain.objects/ReservedOnDiskCacheKeyError';
 export type { SimpleCacheCondition } from './domain.objects/SimpleCacheCondition';

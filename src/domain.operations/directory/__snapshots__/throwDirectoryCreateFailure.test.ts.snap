@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`throwDirectoryCreateFailure given: [case1] an absolute path whose mkdir failed when: [t0] the failure is thrown then: it names the path once, the cause, and the fix 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not create its local directory at /var/cache/app — EACCES: permission denied, mkdir '/var/cache/app'.
+this happens when the process lacks write access to the parent of the local path, or a file sits where a parent dir must go.
+to fix: grant write access to /var/cache and clear any file in the path, or point the local path at a writable dir; the next get or set tries again."
+`;
+
+exports[`throwDirectoryCreateFailure given: [case2] a relative path whose mkdir failed when: [t0] the failure is thrown then: it names the absolute form, and the fix names its parent outright 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not create its local directory at .cache/app (/srv/app/.cache/app) — EACCES: permission denied, mkdir '.cache/app'.
+this happens when the process lacks write access to the parent of the local path, or a file sits where a parent dir must go.
+to fix: grant write access to /srv/app/.cache and clear any file in the path, or point the local path at a writable dir; the next get or set tries again."
+`;
+
+exports[`throwDirectoryCreateFailure given: [case3] a non-Error cause when: [t0] the failure is thrown then: it keeps the words in the message and the cause 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not create its local directory at /var/cache/app — plain string.
+this happens when the process lacks write access to the parent of the local path, or a file sits where a parent dir must go.
+to fix: grant write access to /var/cache and clear any file in the path, or point the local path at a writable dir; the next get or set tries again."
+`;

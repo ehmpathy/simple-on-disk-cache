@@ -1,0 +1,180 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`lazy directory — public contract acceptance given: [#22] a getter whose first read gives no directory when: [t0] the first op runs, then the next then: the first op fails with the fix, and the next op reads again and works 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter gave undefined, which is neither { local } nor { cloud }.
+this happens when the directory is built from config that gave no value, or from a value of another shape.
+to fix: give \`{ local: { path } }\` or \`{ cloud: { path, via } }\`; the next get or set reads the directory again."
+`;
+
+exports[`lazy directory — public contract acceptance given: [case3] a getter whose first read rejects and whose second read succeeds when: [t0] the first op runs, then the next then: the first op fails loud with its cause, and the next op reads again and works 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param /svc-jobs/cache-bucket not found.
+this happens when the getter fails, most often as it reads config the environment cannot yet reach.
+to fix: make the getter's source reachable, or repair the getter; the next get or set reads the directory again."
+`;
+
+exports[`lazy directory — public contract acceptance given: [case4] a cache built with a plain value, and one built with a promise when: [t0] each lists its keys, sets a value, then gets it then: both start empty and round-trip 1`] = `
+{
+  "byPromise": "promise",
+  "byValue": "value",
+  "keysEmptyByPromise": [],
+  "keysEmptyByValue": [],
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [case5] a cache built with a promise that rejects before any op when: [t0] concurrent first ops run, then a later op then: every op rejects with the cause, and the fix names the getter shape 1`] = `
+{
+  "get": "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` promise rejected: region is absent.
+a settled promise cannot be read again, so every later get or set rejects the same way.
+to fix: pass a getter (\`directory: async () => ({ local: { path } })\`) so a later get or set can retry.",
+  "getLater": "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` promise rejected: region is absent.
+a settled promise cannot be read again, so every later get or set rejects the same way.
+to fix: pass a getter (\`directory: async () => ({ local: { path } })\`) so a later get or set can retry.",
+  "keys": "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` promise rejected: region is absent.
+a settled promise cannot be read again, so every later get or set rejects the same way.
+to fix: pass a getter (\`directory: async () => ({ local: { path } })\`) so a later get or set can retry.",
+  "set": "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` promise rejected: region is absent.
+a settled promise cannot be read again, so every later get or set rejects the same way.
+to fix: pass a getter (\`directory: async () => ({ local: { path } })\`) so a later get or set can retry.",
+  "version": "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` promise rejected: region is absent.
+a settled promise cannot be read again, so every later get or set rejects the same way.
+to fix: pass a getter (\`directory: async () => ({ local: { path } })\`) so a later get or set can retry.",
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [case6] the svc-jobs lifecycle: a cache declared at load, whose config arrives later when: [t0] ops run before the config arrives, then after then: the early ops share one failed read, and the cache works once the config arrives 1`] = `
+{
+  "callsAfterConfig": 2,
+  "callsAtLoad": 0,
+  "callsBeforeConfig": 1,
+  "errorsBeforeConfig": [
+    "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: cache path config absent.",
+    "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: cache path config absent.",
+  ],
+  "keysAfterConfig": [
+    "job-123",
+  ],
+  "localDirExists": true,
+  "valueAfterConfig": "queued",
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [g001][case1] a cache built with a getter when: [t0] it is built, then its first op runs then: no getter runs and no local dir exists until the first op 1`] = `
+{
+  "callsAfterFirstOp": 1,
+  "callsAtBuild": 0,
+  "dirAfterFirstOp": true,
+  "dirAtBuild": false,
+  "valueAfterFirstOp": "reads-now",
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [g001][case1] a module that declares caches at load when: [t0] it runs in a bare node process then: it imports with no getter call, no i/o, and no unhandled rejection 1`] = `
+{
+  "localDirExists": false,
+  "signal": null,
+  "status": 0,
+  "stderr": "",
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [g001][i001][o3] a getter that gives a cloud directory on real s3 when: [t0] concurrent first ops run, then a round trip then: the directory is read once, on the first op, and values round-trip through the real adapter 1`] = `
+{
+  "valueOfA": "1",
+  "valueOfC": "3",
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [g001][i001][o7] the svc-jobs wrap: a procedure wrapped at module scope, whose config arrives later when: [t0] calls run before the config arrives, then two calls after then: the early calls fail loud on one read, then the procedure runs once and caches 1`] = `
+{
+  "jobFirst": {
+    "id": "123",
+    "status": "queued",
+  },
+  "jobSecond": {
+    "id": "123",
+    "status": "queued",
+  },
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [g001][o6] a cache built with a getter when: [t0] get, set, and version run on an invalid key then: each op rejects on the key, and no getter runs 1`] = `
+{
+  "get": "✋ InvalidOnDiskCacheKeyError: the on-disk cache key requested is invalid: 'bad/key' — only alphanumeric characters and period, dash, and underscore are allowed
+
+{
+  "key": "bad/key"
+}",
+  "set": "✋ InvalidOnDiskCacheKeyError: the on-disk cache key requested is invalid: 'bad/key' — only alphanumeric characters and period, dash, and underscore are allowed
+
+{
+  "key": "bad/key"
+}",
+  "version": "✋ InvalidOnDiskCacheKeyError: the on-disk cache key requested is invalid: 'bad/key' — only alphanumeric characters and period, dash, and underscore are allowed
+
+{
+  "key": "bad/key"
+}",
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [i001][case2] a cache built with a getter, not yet read when: [t0] five first ops run at once, across get, set, keys, and version then: one read serves all five, and each op returns its value 1`] = `
+{
+  "found": {
+    "keysAfter": [
+      "a",
+      "b",
+    ],
+    "valueOfA": "1",
+    "valueOfB": "2",
+    "versionOfA": "<version>",
+  },
+  "notFound": {
+    "valueOfC": undefined,
+    "versionOfD": undefined,
+  },
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [i001][o1] a local path whose parent is a regular file when: [t0] the first op runs, then the file is cleared and the next op runs then: the first op fails with the path and the fix, and the retry runs the mkdir, not the getter 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not create its local directory at <scratch>/blocker/cache — ENOTDIR: not a directory, mkdir '<scratch>/blocker/cache'.
+this happens when the process lacks write access to the parent of the local path, or a file sits where a parent dir must go.
+to fix: grant write access to <scratch>/blocker and clear any file in the path, or point the local path at a writable dir; the next get or set tries again."
+`;
+
+exports[`lazy directory — public contract acceptance given: [i001][o4] one cache whose first read works, and one whose read fails when: [t0] conditional get and set run as first ops then: the conditional paths run on one read, and surface a failed read with its fix 1`] = `
+{
+  "valueRead": "v2",
+  "versionNext": "<version>",
+  "versionOfK": "<version>",
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [i001][o4] one cache whose first read works, and one whose read fails when: [t0] conditional get and set run as first ops then: the conditional paths run on one read, and surface a failed read with its fix 2`] = `
+{
+  "conditionalGet": "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param absent.
+this happens when the getter fails, most often as it reads config the environment cannot yet reach.
+to fix: make the getter's source reachable, or repair the getter; the next get or set reads the directory again.",
+  "conditionalSet": "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param absent.
+this happens when the getter fails, most often as it reads config the environment cannot yet reach.
+to fix: make the getter's source reachable, or repair the getter; the next get or set reads the directory again.",
+  "keys": "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param absent.
+this happens when the getter fails, most often as it reads config the environment cannot yet reach.
+to fix: make the getter's source reachable, or repair the getter; the next get or set reads the directory again.",
+  "version": "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param absent.
+this happens when the getter fails, most often as it reads config the environment cannot yet reach.
+to fix: make the getter's source reachable, or repair the getter; the next get or set reads the directory again.",
+}
+`;
+
+exports[`lazy directory — public contract acceptance given: [i001][o5] a memory-first cache whose first read fails and whose second works when: [t0] a set fails on the read, then a get, a set, and a get run then: the failed read leaves no memory copy, and the cache works from then on 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param absent.
+this happens when the getter fails, most often as it reads config the environment cannot yet reach.
+to fix: make the getter's source reachable, or repair the getter; the next get or set reads the directory again."
+`;
+
+exports[`lazy directory — public contract acceptance given: [i001][o5] a memory-first cache whose first read fails and whose second works when: [t0] a set fails on the read, then a get, a set, and a get run then: the failed read leaves no memory copy, and the cache works from then on 2`] = `
+{
+  "valueAfterFailure": undefined,
+  "valueAfterSet": "v",
+}
+`;

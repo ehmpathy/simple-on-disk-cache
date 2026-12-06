@@ -104,7 +104,7 @@ const cache = createCache({
 });
 ```
 
-when one writer owns the store (single-writer, write-once, or immutable data), opt into `memory-first` for a per-hot-key perf win (~15ms disk / hundreds of ms cloud → ns). a memory hit short-circuits the source read:
+when one writer owns the store (single-writer, write-once, or immutable data), opt into `memory-first` for a per-hot-key perf win (~15ms local disk / hundreds of ms cloud disk → ns). a memory hit short-circuits the source read:
 
 ```ts
 // opt-in: memory-first (fast), for single-writer / write-once usecases
@@ -150,7 +150,7 @@ creates a cache instance.
 
 | option | type | default | description |
 |--------|------|---------|-------------|
-| `directory` | `DirectoryToPersistTo` | required | where to persist cache files |
+| `directory` | `DirectoryToPersistTo \| Promise<DirectoryToPersistTo> \| () => Promise<DirectoryToPersistTo>` | required | where to persist cache files. read on the first op, once, and memoized — `createCache` itself calls no getter and does no i/o, so a cache built at module load is safe to import before runtime config is reachable. a failed read rejects the op that needed it (a `MalfunctionError` with the cause attached); with a getter, the next op reads again. to fail at boot instead, call any op at boot |
 | `expiration` | `UniDuration \| null` | `{ minutes: 5 }` | default TTL for items |
 | `consistency` | `SimpleOnDiskCacheConsistency` | `'source-first'` | read polarity: `'source-first'` reads the source store every time (correct); `'memory-first'` short-circuits on an in-process memory hit (fast, single-writer only) |
 
@@ -257,8 +257,8 @@ await cache.set(key, next, { condition: { version: token } }); // throws if the 
 > `version(key)` first (it honors expiry on both tiers and returns `undefined` for an expired key).
 
 > note: `get` + `condition` and `set` + `condition` do NOT give the same atomicity. a conditional
-> `set` runs its whole read-check-write under the per-key lock (disk) or the native conditional
-> write (s3), so it is serialized against concurrent writers. a conditional `get` checks the token
+> `set` runs its whole read-check-write under the per-key lock (local disk) or the native conditional
+> write (cloud disk), so it is serialized against concurrent writers. a conditional `get` checks the token
 > and returns the value from ONE physical source read (so the token and the value it returns are
 > internally consistent — no check-then-read gap), but it takes no lock, so it proves only that the
 > token was current at that read, not that the value stays frozen for any later read. do not assume a
@@ -321,7 +321,7 @@ await cache.set(key, next, { condition: { version: token } }); // throws if the 
 >   holder after ~30s, and fails loud (`UnexpectedCodePathError`) if it cannot acquire within ~5s
 >   rather than hang forever.
 > - **orphaned lock file:** if a holder crashes and never returns, its `${key}#lock` file sits on
->   disk until the next writer reclaims it (harmless — `keys()` never scans the directory — but it
+>   the local disk until the next writer reclaims it (harmless — `keys()` never scans the directory — but it
 >   is not proactively swept).
 > - **false reclaim on a slow-but-alive writer:** the 30s stale-reclaim assumes a lock older than
 >   30s means a crash. on a slow or degraded filesystem (e.g. the NFS / mounted-dir case, which the

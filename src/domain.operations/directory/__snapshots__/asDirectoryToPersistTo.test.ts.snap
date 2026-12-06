@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`asDirectoryToPersistTo a bad shape from a getter says what the next op does, and the message is snapped 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter gave undefined, which is neither { local } nor { cloud }.
+this happens when the directory is built from config that gave no value, or from a value of another shape.
+to fix: give \`{ local: { path } }\` or \`{ cloud: { path, via } }\`; the next get or set reads the directory again."
+`;
+
+exports[`asDirectoryToPersistTo a bad shape from a promise says what the next op does, and the message is snapped 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` promise gave undefined, which is neither { local } nor { cloud }.
+this happens when the directory is built from config that gave no value, or from a value of another shape.
+to fix: give \`{ local: { path } }\` or \`{ cloud: { path, via } }\`; a settled promise cannot be read again, so pass a getter to retry."
+`;
+
+exports[`asDirectoryToPersistTo a bad shape from a value says what the next op does, and the message is snapped 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` value gave undefined, which is neither { local } nor { cloud }.
+this happens when the directory is built from config that gave no value, or from a value of another shape.
+to fix: give \`{ local: { path } }\` or \`{ cloud: { path, via } }\`; a value is read once, so build the cache again with a valid directory."
+`;

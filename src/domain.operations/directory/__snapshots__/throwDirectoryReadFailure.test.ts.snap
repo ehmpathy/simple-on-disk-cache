@@ -1,0 +1,25 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`throwDirectoryReadFailure given: [case1] a getter that rejected with an Error when: [t0] the failure is thrown then: it names the cause and says the next op retries 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param /svc-jobs/cache-bucket not found.
+this happens when the getter fails, most often as it reads config the environment cannot yet reach.
+to fix: make the getter's source reachable, or repair the getter; the next get or set reads the directory again."
+`;
+
+exports[`throwDirectoryReadFailure given: [case2] a promise that rejected with an Error when: [t0] the failure is thrown then: it says the promise cannot be read again and names the getter shape 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` promise rejected: region is absent.
+a settled promise cannot be read again, so every later get or set rejects the same way.
+to fix: pass a getter (\`directory: async () => ({ local: { path } })\`) so a later get or set can retry."
+`;
+
+exports[`throwDirectoryReadFailure given: [case4] a getter that rejected with a non-Error when: [t0] the failure is thrown then: it keeps the words in the message and the cause 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: plain string.
+this happens when the getter fails, most often as it reads config the environment cannot yet reach.
+to fix: make the getter's source reachable, or repair the getter; the next get or set reads the directory again."
+`;
+
+exports[`throwDirectoryReadFailure given: [case5] a promise that rejected with a non-Error when: [t0] the failure is thrown then: it keeps the words and names the getter shape 1`] = `
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` promise rejected: plain string.
+a settled promise cannot be read again, so every later get or set rejects the same way.
+to fix: pass a getter (\`directory: async () => ({ local: { path } })\`) so a later get or set can retry."
+`;
