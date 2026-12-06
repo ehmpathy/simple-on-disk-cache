@@ -24,7 +24,11 @@ jest.setTimeout(60 * 1000);
 
 describe('cache', () => {
   describe('local', () => {
-    const directoryToPersistTo = { local: { path: `${__dirname}/__tmp__` } };
+    // .note = a dir of its own: cache.conditionals.integration runs in a parallel worker, and a
+    //         shared dir shares the valid-keys index, whose cross-process writes can lose a key
+    const directoryToPersistTo = {
+      local: { path: `${__dirname}/__tmp__/cache.integration` },
+    };
     it('should round-trip an empty-string value on a memory-first cache', async () => {
       // regression: an empty string is a legitimate cached value, distinct from undefined (a
       // tombstone). the memory-first read path once used truthy guards that misread '' as a miss →
@@ -485,7 +489,9 @@ describe('cache', () => {
       expect(value).toEqual(undefined);
     });
     it('should support an async getter for the directory to persist to', async () => {
-      const { set, get } = createCache({ directory: directoryToPersistTo });
+      const { set, get } = createCache({
+        directory: async () => directoryToPersistTo,
+      });
       await set('what-do-you-call-a-fake-noodle', 'an-impasta');
       const answer = await get('what-do-you-call-a-fake-noodle');
       expect(answer).toEqual('an-impasta');

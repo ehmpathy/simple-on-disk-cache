@@ -70,8 +70,8 @@ importers:
         specifier: ^0.13.27
         version: 0.13.27
       declapract-typescript-ehmpathy:
-        specifier: ^0.51.2
-        version: 0.51.2(declapract@0.13.27)
+        specifier: ^0.51.3
+        version: 0.51.3(declapract@0.13.27)
       declastruct:
         specifier: 1.9.2
         version: 1.9.2(domain-objects@0.34.0)
@@ -103,26 +103,26 @@ importers:
         specifier: 0.2.3
         version: 0.2.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
       rhachet-brains-openrouter:
-        specifier: 0.1.3
-        version: 0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
+        specifier: 0.2.0
+        version: 0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
       rhachet-brains-xai:
         specifier: 0.3.3
         version: 0.3.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
       rhachet-roles-bhrain:
         specifier: 0.45.0
-        version: 0.45.0(@types/node@22.15.21)(rhachet-brains-openrouter@0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0)
+        version: 0.45.0(@types/node@22.15.21)(rhachet-brains-openrouter@0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0)
       rhachet-roles-bhrowser:
-        specifier: 0.1.0
-        version: 0.1.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
+        specifier: 0.3.0
+        version: 0.3.0
       rhachet-roles-bhuild:
         specifier: 0.26.0
-        version: 0.26.0(rhachet-brains-openrouter@0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet-brains-xai@0.3.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet-roles-bhrain@0.45.0(@types/node@22.15.21)(rhachet-brains-openrouter@0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0)
+        version: 0.26.0(rhachet-brains-openrouter@0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet-brains-xai@0.3.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet-roles-bhrain@0.45.0(@types/node@22.15.21)(rhachet-brains-openrouter@0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0)
       rhachet-roles-ehmpathy:
         specifier: 1.46.0
         version: 1.46.0(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))
       rhachet-roles-ghlitch:
-        specifier: 0.3.0
-        version: 0.3.0(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))
+        specifier: 0.4.0
+        version: 0.4.0(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))
       rhachet-roles-rhachet:
         specifier: 0.1.7
         version: 0.1.7(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
@@ -3187,8 +3187,8 @@ packages:
       supports-color:
         optional: true
 
-  declapract-typescript-ehmpathy@0.51.2:
-    resolution: {integrity: sha512-Uu4+C7rxWHys9u6u3/FXc48fK1NxfMMWqS4+w5soUce8hPEb3UkDG9eplvVslaRK18XRlwNRKK4KT0l9eUCDAA==}
+  declapract-typescript-ehmpathy@0.51.3:
+    resolution: {integrity: sha512-G1XxEl+lqjLz1PvyMXh+S+uQ9iaj6ga1f3y+/BUjF+tc6EGmmwVxUrsK2JkQMtr1g8XgPLnvg/P8oGfp93OvVA==}
     peerDependencies:
       declapract: '>=0.13.26'
 
@@ -4889,8 +4889,8 @@ packages:
     peerDependencies:
       rhachet: '>=1.21.4'
 
-  rhachet-brains-openrouter@0.1.3:
-    resolution: {integrity: sha512-DaA0AgnL7z1CBS7SGpxlZbT2T6RL6caW++hoMJ1PNxZl/si9VGVRQN8YWS1l23GtNtimL1mdImolnDsXmm6s2g==}
+  rhachet-brains-openrouter@0.2.0:
+    resolution: {integrity: sha512-KECvetfuUTyaQ3s1VYmJh1/AyvPSBpC5Ff8u5s4B2S6OLCCvsDVtAhF8fzA5sRmqlXwMt06zY5teagRLSENX+A==}
     engines: {node: '>=8.0.0'}
     peerDependencies:
       rhachet: '>=1.21.4'
@@ -4908,8 +4908,8 @@ packages:
       rhachet: '>=1.49.2'
       rhachet-brains-openrouter: '>=0.1.3'
 
-  rhachet-roles-bhrowser@0.1.0:
-    resolution: {integrity: sha512-nIMR3dQZhYw0/mHdZ6V5Rb6HVinyy/WcggeLZU1g0p/eckLY8n8vxMRVzjxcuzafu9mZmuBBErT5jIZDMZYNbg==}
+  rhachet-roles-bhrowser@0.3.0:
+    resolution: {integrity: sha512-7odFozXCPHWq2iJg/iElxNKgMD6j7I40Wy+3dw1W50ljrAfoEn/8+Lpf+fCEk9yaMMqXu6BSfxYVIx63hTb9kA==}
     engines: {node: '>=8.0.0'}
 
   rhachet-roles-bhuild@0.26.0:
@@ -4925,8 +4925,8 @@ packages:
     resolution: {integrity: sha512-XfigMe7YRh1ECbMzmI2wpGSWCwMM/uMds3amQXud1YgZeMGTecdtrbMQQYaWvTge/NmLSYUONJAextZh7TzF+A==}
     engines: {node: '>=8.0.0'}
 
-  rhachet-roles-ghlitch@0.3.0:
-    resolution: {integrity: sha512-MDtAWoIFKQInI7KRBL6LmG1Hqcu7w5Rta3kl2VS1lDR89R3qARcGv+zKJt3E09UhOeGaUavshzThSotWmQ3JMA==}
+  rhachet-roles-ghlitch@0.4.0:
+    resolution: {integrity: sha512-AopepKUDlwQAINjuVenba02EAFVZhi3Tn4hQQOxYbbh+83WeXV7GpfooaXuG0jRQ81Hdzk9iKGxWODMYyQq1IQ==}
     engines: {node: '>=8.0.0'}
 
   rhachet-roles-rhachet@0.1.7:
@@ -5720,7 +5720,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.943.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/eventstream-serde-browser': 4.3.6
       '@smithy/eventstream-serde-config-resolver': 4.4.6
       '@smithy/eventstream-serde-node': 4.3.6
@@ -5736,7 +5736,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -5767,7 +5767,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.943.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -5781,7 +5781,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -5814,7 +5814,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.940.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -5827,7 +5827,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -5859,7 +5859,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.940.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -5872,7 +5872,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -5904,7 +5904,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.943.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -5917,7 +5917,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -5948,7 +5948,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.940.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/eventstream-serde-browser': 4.3.6
       '@smithy/eventstream-serde-config-resolver': 4.4.6
       '@smithy/eventstream-serde-node': 4.3.6
@@ -5964,7 +5964,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -5997,7 +5997,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.943.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -6010,7 +6010,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -6042,7 +6042,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.940.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -6055,7 +6055,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -6145,7 +6145,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.943.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -6158,7 +6158,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -6188,7 +6188,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.972.16
       '@aws-sdk/util-user-agent-node': 3.973.31
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -6201,7 +6201,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -6229,7 +6229,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.804.0
       '@aws-sdk/util-user-agent-node': 3.806.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -6242,7 +6242,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -6272,7 +6272,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.940.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -6285,7 +6285,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -6315,7 +6315,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.943.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -6328,7 +6328,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -6359,7 +6359,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.804.0
       '@aws-sdk/util-user-agent-node': 3.806.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -6372,7 +6372,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -6390,13 +6390,13 @@ snapshots:
   '@aws-sdk/core@3.806.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/node-config-provider': 4.4.5
       '@smithy/property-provider': 4.5.2
       '@smithy/protocol-http': 5.4.5
       '@smithy/signature-v4': 5.6.2
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/util-middleware': 4.3.5
       fast-xml-parser: 4.4.1
       tslib: 2.8.1
@@ -6405,13 +6405,13 @@ snapshots:
     dependencies:
       '@aws-sdk/types': 3.936.0
       '@aws-sdk/xml-builder': 3.930.0
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/node-config-provider': 4.4.5
       '@smithy/property-provider': 4.5.2
       '@smithy/protocol-http': 5.4.5
       '@smithy/signature-v4': 5.6.2
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/util-base64': 4.4.5
       '@smithy/util-middleware': 4.3.5
       '@smithy/util-utf8': 4.3.5
@@ -6421,13 +6421,13 @@ snapshots:
     dependencies:
       '@aws-sdk/types': 3.936.0
       '@aws-sdk/xml-builder': 3.930.0
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/node-config-provider': 4.4.5
       '@smithy/property-provider': 4.5.2
       '@smithy/protocol-http': 5.4.5
       '@smithy/signature-v4': 5.6.2
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/util-base64': 4.4.5
       '@smithy/util-middleware': 4.3.5
       '@smithy/util-utf8': 4.3.5
@@ -6460,7 +6460,7 @@ snapshots:
       '@aws-sdk/core': 3.806.0
       '@aws-sdk/types': 3.804.0
       '@smithy/property-provider': 4.5.2
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-env@3.940.0':
@@ -6468,7 +6468,7 @@ snapshots:
       '@aws-sdk/core': 3.940.0
       '@aws-sdk/types': 3.936.0
       '@smithy/property-provider': 4.5.2
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-env@3.943.0':
@@ -6476,15 +6476,15 @@ snapshots:
       '@aws-sdk/core': 3.943.0
       '@aws-sdk/types': 3.936.0
       '@smithy/property-provider': 4.5.2
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-env@3.972.44':
     dependencies:
       '@aws-sdk/core': 3.974.27
       '@aws-sdk/types': 3.973.15
-      '@smithy/core': 3.29.1
-      '@smithy/types': 4.15.1
+      '@smithy/core': 3.41.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-http@3.806.0':
@@ -6496,7 +6496,7 @@ snapshots:
       '@smithy/property-provider': 4.5.2
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/util-stream': 4.6.6
       tslib: 2.8.1
 
@@ -6509,7 +6509,7 @@ snapshots:
       '@smithy/property-provider': 4.5.2
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/util-stream': 4.6.6
       tslib: 2.8.1
 
@@ -6522,7 +6522,7 @@ snapshots:
       '@smithy/property-provider': 4.5.2
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/util-stream': 4.6.6
       tslib: 2.8.1
 
@@ -6530,10 +6530,10 @@ snapshots:
     dependencies:
       '@aws-sdk/core': 3.974.27
       '@aws-sdk/types': 3.973.15
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/node-http-handler': 4.9.3
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-ini@3.806.0':
@@ -6549,7 +6549,7 @@ snapshots:
       '@smithy/credential-provider-imds': 4.3.8
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6568,7 +6568,7 @@ snapshots:
       '@smithy/credential-provider-imds': 4.3.8
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6587,7 +6587,7 @@ snapshots:
       '@smithy/credential-provider-imds': 4.3.8
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6603,9 +6603,9 @@ snapshots:
       '@aws-sdk/credential-provider-web-identity': 3.972.49
       '@aws-sdk/nested-clients': 3.997.27
       '@aws-sdk/types': 3.973.15
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/credential-provider-imds': 4.3.8
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-login@3.940.0':
@@ -6616,7 +6616,7 @@ snapshots:
       '@smithy/property-provider': 4.5.2
       '@smithy/protocol-http': 5.4.5
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6629,7 +6629,7 @@ snapshots:
       '@smithy/property-provider': 4.5.2
       '@smithy/protocol-http': 5.4.5
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6639,8 +6639,8 @@ snapshots:
       '@aws-sdk/core': 3.974.27
       '@aws-sdk/nested-clients': 3.997.27
       '@aws-sdk/types': 3.973.15
-      '@smithy/core': 3.29.1
-      '@smithy/types': 4.15.1
+      '@smithy/core': 3.41.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-node@3.806.0':
@@ -6655,7 +6655,7 @@ snapshots:
       '@smithy/credential-provider-imds': 4.3.8
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6672,7 +6672,7 @@ snapshots:
       '@smithy/credential-provider-imds': 4.3.8
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6689,7 +6689,7 @@ snapshots:
       '@smithy/credential-provider-imds': 4.3.8
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6714,7 +6714,7 @@ snapshots:
       '@aws-sdk/types': 3.804.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-process@3.940.0':
@@ -6723,7 +6723,7 @@ snapshots:
       '@aws-sdk/types': 3.936.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-process@3.943.0':
@@ -6732,15 +6732,15 @@ snapshots:
       '@aws-sdk/types': 3.936.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-process@3.972.44':
     dependencies:
       '@aws-sdk/core': 3.974.27
       '@aws-sdk/types': 3.973.15
-      '@smithy/core': 3.29.1
-      '@smithy/types': 4.15.1
+      '@smithy/core': 3.41.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-sso@3.806.0':
@@ -6751,7 +6751,7 @@ snapshots:
       '@aws-sdk/types': 3.804.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6764,7 +6764,7 @@ snapshots:
       '@aws-sdk/types': 3.936.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6777,7 +6777,7 @@ snapshots:
       '@aws-sdk/types': 3.936.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6788,8 +6788,8 @@ snapshots:
       '@aws-sdk/nested-clients': 3.997.27
       '@aws-sdk/token-providers': 3.1071.0
       '@aws-sdk/types': 3.973.15
-      '@smithy/core': 3.29.1
-      '@smithy/types': 4.15.1
+      '@smithy/core': 3.41.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/credential-provider-web-identity@3.806.0':
@@ -6798,7 +6798,7 @@ snapshots:
       '@aws-sdk/nested-clients': 3.806.0
       '@aws-sdk/types': 3.804.0
       '@smithy/property-provider': 4.5.2
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6810,7 +6810,7 @@ snapshots:
       '@aws-sdk/types': 3.936.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6822,7 +6822,7 @@ snapshots:
       '@aws-sdk/types': 3.936.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -6832,8 +6832,8 @@ snapshots:
       '@aws-sdk/core': 3.974.27
       '@aws-sdk/nested-clients': 3.997.27
       '@aws-sdk/types': 3.973.15
-      '@smithy/core': 3.29.1
-      '@smithy/types': 4.15.1
+      '@smithy/core': 3.41.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-bucket-endpoint@3.972.21':
@@ -6855,14 +6855,14 @@ snapshots:
     dependencies:
       '@aws-sdk/types': 3.804.0
       '@smithy/protocol-http': 5.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-host-header@3.936.0':
     dependencies:
       '@aws-sdk/types': 3.936.0
       '@smithy/protocol-http': 5.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-host-header@3.972.16':
@@ -6878,13 +6878,13 @@ snapshots:
   '@aws-sdk/middleware-logger@3.804.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-logger@3.936.0':
     dependencies:
       '@aws-sdk/types': 3.936.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-logger@3.972.15':
@@ -6896,7 +6896,7 @@ snapshots:
     dependencies:
       '@aws-sdk/types': 3.804.0
       '@smithy/protocol-http': 5.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-recursion-detection@3.936.0':
@@ -6904,7 +6904,7 @@ snapshots:
       '@aws-sdk/types': 3.936.0
       '@aws/lambda-invoke-store': 0.2.4
       '@smithy/protocol-http': 5.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-recursion-detection@3.972.17':
@@ -6920,7 +6920,7 @@ snapshots:
       '@smithy/protocol-http': 5.4.5
       '@smithy/signature-v4': 5.6.2
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-sdk-rds@3.936.0':
@@ -6930,7 +6930,7 @@ snapshots:
       '@smithy/middleware-endpoint': 4.5.5
       '@smithy/protocol-http': 5.4.5
       '@smithy/signature-v4': 5.6.2
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-sdk-s3@3.972.48':
@@ -6952,9 +6952,9 @@ snapshots:
       '@aws-sdk/core': 3.806.0
       '@aws-sdk/types': 3.804.0
       '@aws-sdk/util-endpoints': 3.806.0
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/protocol-http': 5.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-user-agent@3.940.0':
@@ -6962,9 +6962,9 @@ snapshots:
       '@aws-sdk/core': 3.940.0
       '@aws-sdk/types': 3.936.0
       '@aws-sdk/util-endpoints': 3.936.0
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/protocol-http': 5.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-user-agent@3.943.0':
@@ -6972,9 +6972,9 @@ snapshots:
       '@aws-sdk/core': 3.943.0
       '@aws-sdk/types': 3.936.0
       '@aws-sdk/util-endpoints': 3.936.0
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/protocol-http': 5.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/middleware-user-agent@3.972.45':
@@ -6997,7 +6997,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.804.0
       '@aws-sdk/util-user-agent-node': 3.806.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -7010,7 +7010,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -7040,7 +7040,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.940.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -7053,7 +7053,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -7083,7 +7083,7 @@ snapshots:
       '@aws-sdk/util-user-agent-browser': 3.936.0
       '@aws-sdk/util-user-agent-node': 3.943.0
       '@smithy/config-resolver': 4.5.5
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/hash-node': 4.3.5
       '@smithy/invalid-dependency': 4.3.5
@@ -7096,7 +7096,7 @@ snapshots:
       '@smithy/node-http-handler': 4.9.3
       '@smithy/protocol-http': 5.4.5
       '@smithy/smithy-client': 4.13.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-base64': 4.4.5
       '@smithy/util-body-length-browser': 4.3.5
@@ -7116,17 +7116,17 @@ snapshots:
       '@aws-sdk/core': 3.974.27
       '@aws-sdk/signature-v4-multi-region': 3.996.38
       '@aws-sdk/types': 3.973.15
-      '@smithy/core': 3.29.1
+      '@smithy/core': 3.41.1
       '@smithy/fetch-http-handler': 5.6.3
       '@smithy/node-http-handler': 4.9.3
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/region-config-resolver@3.806.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
       '@smithy/node-config-provider': 4.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/util-config-provider': 4.5.2
       '@smithy/util-middleware': 4.3.5
       tslib: 2.8.1
@@ -7136,7 +7136,7 @@ snapshots:
       '@aws-sdk/types': 3.936.0
       '@smithy/config-resolver': 4.5.5
       '@smithy/node-config-provider': 4.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/region-config-resolver@3.972.19':
@@ -7156,8 +7156,8 @@ snapshots:
       '@aws-sdk/core': 3.974.27
       '@aws-sdk/nested-clients': 3.997.27
       '@aws-sdk/types': 3.973.15
-      '@smithy/core': 3.29.1
-      '@smithy/types': 4.15.1
+      '@smithy/core': 3.41.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/token-providers@3.806.0':
@@ -7166,7 +7166,7 @@ snapshots:
       '@aws-sdk/types': 3.804.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -7178,7 +7178,7 @@ snapshots:
       '@aws-sdk/types': 3.936.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
@@ -7190,14 +7190,14 @@ snapshots:
       '@aws-sdk/types': 3.936.0
       '@smithy/property-provider': 4.5.2
       '@smithy/shared-ini-file-loader': 4.4.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
     transitivePeerDependencies:
       - aws-crt
 
   '@aws-sdk/types@3.804.0':
     dependencies:
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/types@3.936.0':
@@ -7218,14 +7218,14 @@ snapshots:
   '@aws-sdk/util-endpoints@3.806.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/util-endpoints': 3.5.5
       tslib: 2.8.1
 
   '@aws-sdk/util-endpoints@3.936.0':
     dependencies:
       '@aws-sdk/types': 3.936.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       '@smithy/url-parser': 4.3.5
       '@smithy/util-endpoints': 3.5.5
       tslib: 2.8.1
@@ -7240,7 +7240,7 @@ snapshots:
     dependencies:
       '@aws-sdk/types': 3.936.0
       '@smithy/querystring-builder': 4.5.2
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/util-locate-window@3.893.0':
@@ -7250,14 +7250,14 @@ snapshots:
   '@aws-sdk/util-user-agent-browser@3.804.0':
     dependencies:
       '@aws-sdk/types': 3.804.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       bowser: 2.13.1
       tslib: 2.8.1
 
   '@aws-sdk/util-user-agent-browser@3.936.0':
     dependencies:
       '@aws-sdk/types': 3.936.0
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       bowser: 2.13.1
       tslib: 2.8.1
 
@@ -7271,7 +7271,7 @@ snapshots:
       '@aws-sdk/middleware-user-agent': 3.806.0
       '@aws-sdk/types': 3.804.0
       '@smithy/node-config-provider': 4.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/util-user-agent-node@3.940.0':
@@ -7279,7 +7279,7 @@ snapshots:
       '@aws-sdk/middleware-user-agent': 3.940.0
       '@aws-sdk/types': 3.936.0
       '@smithy/node-config-provider': 4.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/util-user-agent-node@3.943.0':
@@ -7287,7 +7287,7 @@ snapshots:
       '@aws-sdk/middleware-user-agent': 3.943.0
       '@aws-sdk/types': 3.936.0
       '@smithy/node-config-provider': 4.4.5
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@aws-sdk/util-user-agent-node@3.973.31':
@@ -7297,7 +7297,7 @@ snapshots:
 
   '@aws-sdk/xml-builder@3.930.0':
     dependencies:
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       fast-xml-parser: 5.2.5
       tslib: 2.8.1
 
@@ -8729,8 +8729,8 @@ snapshots:
 
   '@smithy/credential-provider-imds@4.3.8':
     dependencies:
-      '@smithy/core': 3.29.1
-      '@smithy/types': 4.15.1
+      '@smithy/core': 3.41.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@smithy/eventstream-serde-browser@4.3.6':
@@ -8843,7 +8843,7 @@ snapshots:
 
   '@smithy/shared-ini-file-loader@4.4.0':
     dependencies:
-      '@smithy/types': 4.15.1
+      '@smithy/types': 4.20.0
       tslib: 2.8.1
 
   '@smithy/signature-v4@5.4.5':
@@ -9908,7 +9908,7 @@ snapshots:
     dependencies:
       ms: 2.1.3
 
-  declapract-typescript-ehmpathy@0.51.2(declapract@0.13.27):
+  declapract-typescript-ehmpathy@0.51.3(declapract@0.13.27):
     dependencies:
       '@typescript/typescript6': 6.0.2
       declapract: 0.13.27
@@ -11977,7 +11977,7 @@ snapshots:
     transitivePeerDependencies:
       - ws
 
-  rhachet-brains-openrouter@0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)):
+  rhachet-brains-openrouter@0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)):
     dependencies:
       domain-objects: 0.31.9
       helpful-errors: 1.7.5
@@ -12007,7 +12007,7 @@ snapshots:
     transitivePeerDependencies:
       - ws
 
-  rhachet-roles-bhrain@0.45.0(@types/node@22.15.21)(rhachet-brains-openrouter@0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0):
+  rhachet-roles-bhrain@0.45.0(@types/node@22.15.21)(rhachet-brains-openrouter@0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0):
     dependencies:
       '@ehmpathy/as-command': 1.0.3
       '@ehmpathy/uni-time': 1.8.1
@@ -12027,7 +12027,7 @@ snapshots:
       rhachet: 1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)
       rhachet-artifact: 1.0.3
       rhachet-artifact-git: 1.1.5
-      rhachet-brains-openrouter: 0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
+      rhachet-brains-openrouter: 0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
       serde-fns: 1.2.0
       simple-in-memory-cache: 0.4.0
       simple-on-disk-cache: 1.8.1(with-simple-cache@0.17.0)
@@ -12046,29 +12046,25 @@ snapshots:
       - with-simple-cache
       - ws
 
-  rhachet-roles-bhrowser@0.1.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)):
+  rhachet-roles-bhrowser@0.3.0:
     dependencies:
       as-procedure: 1.1.7
-      domain-objects: 0.31.9
-      helpful-errors: 1.7.3
+      domain-objects: 0.34.0
+      helpful-errors: 1.7.5
       playwright: 1.60.0
-      rhachet-brains-xai: 0.3.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
-      type-fns: 1.21.0
+      type-fns: 1.21.4
       zod: 4.3.4
-    transitivePeerDependencies:
-      - rhachet
-      - ws
 
-  rhachet-roles-bhuild@0.26.0(rhachet-brains-openrouter@0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet-brains-xai@0.3.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet-roles-bhrain@0.45.0(@types/node@22.15.21)(rhachet-brains-openrouter@0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0):
+  rhachet-roles-bhuild@0.26.0(rhachet-brains-openrouter@0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet-brains-xai@0.3.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet-roles-bhrain@0.45.0(@types/node@22.15.21)(rhachet-brains-openrouter@0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0):
     dependencies:
       domain-objects: 0.31.9
       emoji-space-shim: 0.0.0
       helpful-errors: 1.7.3
       iso-time: 1.11.7
       rhachet: 1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)
-      rhachet-brains-openrouter: 0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
+      rhachet-brains-openrouter: 0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
       rhachet-brains-xai: 0.3.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))
-      rhachet-roles-bhrain: 0.45.0(@types/node@22.15.21)(rhachet-brains-openrouter@0.1.3(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0)
+      rhachet-roles-bhrain: 0.45.0(@types/node@22.15.21)(rhachet-brains-openrouter@0.2.0(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4)))(rhachet@1.55.1(declastruct-aws@1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4))(zod@4.3.4))(with-simple-cache@0.17.0)
       simple-on-disk-cache: 1.8.1(with-simple-cache@0.17.0)
       test-fns: 1.15.7
       with-simple-mutex: 0.1.1
@@ -12095,7 +12091,7 @@ snapshots:
       - '@huggingface/transformers'
       - '@tensorflow/tfjs'
 
-  rhachet-roles-ghlitch@0.3.0(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5)):
+  rhachet-roles-ghlitch@0.4.0(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5)):
     dependencies:
       as-procedure: 1.1.7
       declastruct-aws: 1.5.2(@huggingface/transformers@4.2.0)(@tensorflow/tfjs@4.22.0(seedrandom@3.0.5))(zod@4.3.4)
