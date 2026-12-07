@@ -3,7 +3,7 @@
   "author": "ehmpathy",
   "description": "A simple on-disk cache, supporting local and remote filesystem targets, with time based expiration policies.",
   "private": false,
-  "version": "1.8.1",
+  "version": "1.8.2",
   "repository": "ehmpathy/simple-on-disk-cache",
   "homepage": "https://github.com/ehmpathy/simple-on-disk-cache",
   "keywords": [
