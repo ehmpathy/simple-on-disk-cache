@@ -1,0 +1,7 @@
+slug: 'carry-route-records-to-main'
+source: 'peer:human'
+status:
+  choice: 'fulfilled'
+  reason: 'carried to beav/chore-route-records-declapract-upgrade; pr titled chore(route): records of the declapract upgrade'
+why:
+  ask: 'carry the local route-record commit onto a fresh branch from main and open a pr'
