@@ -1,0 +1,7 @@
+slug: 'release-to-prod'
+source: 'peer:human'
+status:
+  choice: 'fulfilled'
+  reason: 'simple-on-disk-cache 1.8.2 on npm latest'
+why:
+  ask: 'release pr 54 to prod, watch to the publish, report the version'
