@@ -28,4 +28,4 @@ clean: one field in package.json. reversal = flip it back.
 
 ## .verdict
 
-awaits human review.
+settled: **a**, by the repo owner (uladkasach) on pr #54, with an approved review. seed S4.

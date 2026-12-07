@@ -1,0 +1,7 @@
+slug: 'drive-declapract-upgrade-route'
+source: 'peer:human'
+status:
+  choice: 'fulfilled'
+  reason: 'route complete; stones 3.2 and 3.4 approved'
+why:
+  ask: 'drive the declapract upgrade route to complete'
