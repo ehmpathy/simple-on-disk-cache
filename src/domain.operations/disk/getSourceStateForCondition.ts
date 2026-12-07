@@ -1,5 +1,6 @@
-import type { DirectoryToPersistTo } from '../../domain.objects/DirectoryToPersistTo';
-import { isRecordExpired } from '../envelope/isRecordExpired';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+import { isRecordExpired } from '@/src/domain.operations/envelope/isRecordExpired';
+
 import { getSourceEntry } from './getSourceEntry';
 
 /**

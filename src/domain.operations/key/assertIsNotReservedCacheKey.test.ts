@@ -1,7 +1,8 @@
 import { getError } from 'test-fns';
 
-import { RESERVED_CACHE_KEY_FOR_VALID_KEYS } from '../../domain.objects/RESERVED_CACHE_KEY_FOR_VALID_KEYS';
-import { ReservedOnDiskCacheKeyError } from '../../domain.objects/ReservedOnDiskCacheKeyError';
+import { RESERVED_CACHE_KEY_FOR_VALID_KEYS } from '@/src/domain.objects/RESERVED_CACHE_KEY_FOR_VALID_KEYS';
+import { ReservedOnDiskCacheKeyError } from '@/src/domain.objects/ReservedOnDiskCacheKeyError';
+
 import { assertIsNotReservedCacheKey } from './assertIsNotReservedCacheKey';
 
 describe('assertIsNotReservedCacheKey', () => {

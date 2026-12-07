@@ -1,7 +1,8 @@
-import type { DirectoryToPersistTo } from '../../domain.objects/DirectoryToPersistTo';
-import { isCloudDirectory } from '../directory/isCloudDirectory';
-import { isLocalDirectory } from '../directory/isLocalDirectory';
-import { throwDirectoryUnsupported } from '../directory/throwDirectoryUnsupported';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+import { isCloudDirectory } from '@/src/domain.operations/directory/isCloudDirectory';
+import { isLocalDirectory } from '@/src/domain.operations/directory/isLocalDirectory';
+import { throwDirectoryUnsupported } from '@/src/domain.operations/directory/throwDirectoryUnsupported';
+
 import { getCloudSourceEntry } from './getCloudSourceEntry';
 import { getLocalSourceEntry } from './getLocalSourceEntry';
 import type { SourceEntry } from './SourceEntry';

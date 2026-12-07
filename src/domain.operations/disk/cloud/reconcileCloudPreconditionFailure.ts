@@ -1,13 +1,14 @@
 import { UnexpectedCodePathError } from 'helpful-errors';
 
-import type { DirectoryToPersistTo } from '../../../domain.objects/DirectoryToPersistTo';
-import type { SimpleCacheCondition } from '../../../domain.objects/SimpleCacheCondition';
-import type { SimpleOnDiskCacheCloudAdapter } from '../../../domain.objects/SimpleOnDiskCacheCloudAdapter';
-import { assertConditionMet } from '../../condition/assertConditionMet';
-import { throwConditionMismatch } from '../../condition/throwConditionMismatch';
-import { isRecordExpired } from '../../envelope/isRecordExpired';
-import { getSourceEntry } from '../getSourceEntry';
-import { getSourceVersion } from '../getSourceVersion';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+import type { SimpleCacheCondition } from '@/src/domain.objects/SimpleCacheCondition';
+import type { SimpleOnDiskCacheCloudAdapter } from '@/src/domain.objects/SimpleOnDiskCacheCloudAdapter';
+import { assertConditionMet } from '@/src/domain.operations/condition/assertConditionMet';
+import { throwConditionMismatch } from '@/src/domain.operations/condition/throwConditionMismatch';
+import { getSourceEntry } from '@/src/domain.operations/disk/getSourceEntry';
+import { getSourceVersion } from '@/src/domain.operations/disk/getSourceVersion';
+import { isRecordExpired } from '@/src/domain.operations/envelope/isRecordExpired';
+
 import { setToCloudExpired } from './setToCloudExpired';
 
 /**

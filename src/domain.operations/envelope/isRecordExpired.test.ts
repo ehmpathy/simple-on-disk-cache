@@ -1,4 +1,5 @@
-import { getMseNow } from '../../utils/getMseNow';
+import { getMseNow } from '@/src/utils/getMseNow';
+
 import { isRecordExpired } from './isRecordExpired';
 
 /**

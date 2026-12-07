@@ -1,9 +1,10 @@
-import type { SimpleOnDiskCacheCloudAdapter } from '../../domain.objects/SimpleOnDiskCacheCloudAdapter';
-import { asCacheUri } from '../directory/asCacheUri';
-import { asParsedEnvelope } from '../envelope/asParsedEnvelope';
-import { asValueFromEnvelope } from '../envelope/asValueFromEnvelope';
-import { getExpiresAtMseFromEnvelope } from '../envelope/getExpiresAtMseFromEnvelope';
-import { warnCorruptEnvelope } from '../envelope/warnCorruptEnvelope';
+import type { SimpleOnDiskCacheCloudAdapter } from '@/src/domain.objects/SimpleOnDiskCacheCloudAdapter';
+import { asCacheUri } from '@/src/domain.operations/directory/asCacheUri';
+import { asParsedEnvelope } from '@/src/domain.operations/envelope/asParsedEnvelope';
+import { asValueFromEnvelope } from '@/src/domain.operations/envelope/asValueFromEnvelope';
+import { getExpiresAtMseFromEnvelope } from '@/src/domain.operations/envelope/getExpiresAtMseFromEnvelope';
+import { warnCorruptEnvelope } from '@/src/domain.operations/envelope/warnCorruptEnvelope';
+
 import { getFromAdapter } from './cloud/getFromAdapter';
 import { getFromAdapterWithMeta } from './cloud/getFromAdapterWithMeta';
 import type { SourceEntry } from './SourceEntry';

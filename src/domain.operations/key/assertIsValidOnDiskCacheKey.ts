@@ -1,4 +1,4 @@
-import { InvalidOnDiskCacheKeyError } from '../../domain.objects/InvalidOnDiskCacheKeyError';
+import { InvalidOnDiskCacheKeyError } from '@/src/domain.objects/InvalidOnDiskCacheKeyError';
 
 /**
  * .what = throw InvalidOnDiskCacheKeyError unless the key is safe for on-disk storage — a local

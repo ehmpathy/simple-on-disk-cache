@@ -1,8 +1,8 @@
 import { randomUUID } from 'crypto';
 import { promises as fs } from 'fs';
 
-import { asErrorCode } from '../../../error/asErrorCode';
-import { delTolerantOfAbsent } from '../delTolerantOfAbsent';
+import { delTolerantOfAbsent } from '@/src/domain.operations/disk/local/delTolerantOfAbsent';
+import { asErrorCode } from '@/src/domain.operations/error/asErrorCode';
 
 /**
  * gen (acquire-if-absent) an exclusive lock file atomically; returns false when it already exists

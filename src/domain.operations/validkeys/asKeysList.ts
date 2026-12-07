@@ -1,4 +1,4 @@
-import type { KeyWithMetadata } from '../../domain.objects/KeyWithMetadata';
+import type { KeyWithMetadata } from '@/src/domain.objects/KeyWithMetadata';
 
 /**
  * project the valid-keys metadata list down to its bare key names

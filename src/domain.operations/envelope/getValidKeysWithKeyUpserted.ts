@@ -1,4 +1,5 @@
-import type { KeyWithMetadata } from '../../domain.objects/KeyWithMetadata';
+import type { KeyWithMetadata } from '@/src/domain.objects/KeyWithMetadata';
+
 import { isRecordExpired } from './isRecordExpired';
 
 /**

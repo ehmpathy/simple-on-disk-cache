@@ -4,12 +4,13 @@ import { createCache as createInMemoryCache } from 'simple-in-memory-cache';
 import { withNot } from 'type-fns';
 import { genBottleneck } from 'with-bottleneck';
 
-import type { DirectoryToPersistTo } from '../domain.objects/DirectoryToPersistTo';
-import type { KeyWithMetadata } from '../domain.objects/KeyWithMetadata';
-import { RESERVED_CACHE_KEY_FOR_VALID_KEYS } from '../domain.objects/RESERVED_CACHE_KEY_FOR_VALID_KEYS';
-import type { SimpleCacheCondition } from '../domain.objects/SimpleCacheCondition';
-import type { SimpleOnDiskCache } from '../domain.objects/SimpleOnDiskCache';
-import type { SimpleOnDiskCacheConsistency } from '../domain.objects/SimpleOnDiskCacheConsistency';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+import type { KeyWithMetadata } from '@/src/domain.objects/KeyWithMetadata';
+import { RESERVED_CACHE_KEY_FOR_VALID_KEYS } from '@/src/domain.objects/RESERVED_CACHE_KEY_FOR_VALID_KEYS';
+import type { SimpleCacheCondition } from '@/src/domain.objects/SimpleCacheCondition';
+import type { SimpleOnDiskCache } from '@/src/domain.objects/SimpleOnDiskCache';
+import type { SimpleOnDiskCacheConsistency } from '@/src/domain.objects/SimpleOnDiskCacheConsistency';
+
 import { assertConditionMet } from './condition/assertConditionMet';
 import { getDirectoryToPersistTo } from './directory/getDirectoryToPersistTo';
 import { isLocalDirectory } from './directory/isLocalDirectory';

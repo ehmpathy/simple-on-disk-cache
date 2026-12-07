@@ -1,5 +1,5 @@
-import type { DirectoryToPersistTo } from '../../domain.objects/DirectoryToPersistTo';
-import type { SimpleOnDiskCacheCloudAdapter } from '../../domain.objects/SimpleOnDiskCacheCloudAdapter';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+import type { SimpleOnDiskCacheCloudAdapter } from '@/src/domain.objects/SimpleOnDiskCacheCloudAdapter';
 
 /**
  * narrow a directory to the cloud-disk variant (a remote object store, e.g. s3)

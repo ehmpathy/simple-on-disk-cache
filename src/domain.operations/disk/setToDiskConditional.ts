@@ -1,9 +1,10 @@
-import type { DirectoryToPersistTo } from '../../domain.objects/DirectoryToPersistTo';
-import type { SimpleCacheCondition } from '../../domain.objects/SimpleCacheCondition';
-import { asCacheUri } from '../directory/asCacheUri';
-import { isCloudDirectory } from '../directory/isCloudDirectory';
-import { isLocalDirectory } from '../directory/isLocalDirectory';
-import { throwDirectoryUnsupported } from '../directory/throwDirectoryUnsupported';
+import type { DirectoryToPersistTo } from '@/src/domain.objects/DirectoryToPersistTo';
+import type { SimpleCacheCondition } from '@/src/domain.objects/SimpleCacheCondition';
+import { asCacheUri } from '@/src/domain.operations/directory/asCacheUri';
+import { isCloudDirectory } from '@/src/domain.operations/directory/isCloudDirectory';
+import { isLocalDirectory } from '@/src/domain.operations/directory/isLocalDirectory';
+import { throwDirectoryUnsupported } from '@/src/domain.operations/directory/throwDirectoryUnsupported';
+
 import { setToCloudConditional } from './cloud/setToCloudConditional';
 import { setToLocalConditional } from './local/setToLocalConditional';
 
