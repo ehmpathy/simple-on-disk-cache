@@ -11,7 +11,7 @@ when a caller passes a promise (F2) that rejects, and no op runs before it settl
 
 B.
 
-- the wish forbids "an unhandled rejection at load"; under A, a rejected promise input reproduces the exact svc-jobs crash through a different shape
+- the wish forbids "an unhandled rejection at load"; under A, a rejected promise input reproduces the exact surf-school-app crash through a different shape
 - the attach is a pure in-memory act; the "no i/o at build" outcome stands
 - the mark applies to a native promise only (`util.types.isPromise`, true across realms). a thenable is never touched at build: a lazy thenable starts its work in `then`, so its `then` waits for the first op, and `[g001]` stands for it too
 - bound: it works only for a promise passed in the tick it was made. one that rejected in an earlier tick was already flagged by node; no cache can undo that. case=5's hint routes such a caller to a getter

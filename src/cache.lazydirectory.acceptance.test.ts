@@ -47,7 +47,7 @@ const asVersionMasked = (version: string | undefined): string | undefined =>
   version === undefined ? undefined : '<version>';
 
 /**
- * .what = a module that declares caches at load, as svc-jobs does, with a getter that rejects and a
+ * .what = a module that declares caches at load, as surf-school-app does, with a getter that rejects and a
  *         promise that rejects; it exits 3 if any getter was called or any local dir created
  * .why = jest workers may swallow an unhandled rejection; a bare node process crashes on one, so a
  *        child process is the only honest witness of "no rejection at load"
@@ -205,7 +205,7 @@ describe('lazy directory — public contract acceptance', () => {
           async () => {
             const scratchPath = getScratchPath();
             const cause = new Error(
-              'ssm param /svc-jobs/cache-bucket not found',
+              'ssm param /surf-school-app/cache-bucket not found',
             );
             const { getter, getCalls } = genCountedGetter({
               steps: [
@@ -220,7 +220,7 @@ describe('lazy directory — public contract acceptance', () => {
             // the first op fails loud: the error names the cache, the cause, and the fix
             const error = await getError(cache.get('needs-config'));
             expect(error.message).toContain(
-              'simple-on-disk-cache could not read its directory — the `directory` getter rejected: ssm param /svc-jobs/cache-bucket not found.',
+              'simple-on-disk-cache could not read its directory — the `directory` getter rejected: ssm param /surf-school-app/cache-bucket not found.',
             );
             expect(error.message).toContain('to fix:');
             expect(error.cause).toBe(cause);
@@ -315,7 +315,7 @@ describe('lazy directory — public contract acceptance', () => {
   );
 
   given(
-    '[case6] the svc-jobs lifecycle: a cache declared at load, whose config arrives later',
+    '[case6] the surf-school-app lifecycle: a cache declared at load, whose config arrives later',
     () => {
       when('[t0] ops run before the config arrives, then after', () => {
         then(
@@ -341,8 +341,8 @@ describe('lazy directory — public contract acceptance', () => {
 
             // concurrent ops before config arrives share one failed read, each fails loud
             const errors = await Promise.all([
-              getError(cache.get('job-123')),
-              getError(cache.set('job-456', 'queued')),
+              getError(cache.get('lesson-123')),
+              getError(cache.set('lesson-456', 'reserved')),
             ]);
             errors.forEach((error) => {
               expect(error.message).toContain(
@@ -354,15 +354,15 @@ describe('lazy directory — public contract acceptance', () => {
 
             // config arrives; the next op reads again
             config.cachePath = scratchPath;
-            await cache.set('job-123', 'queued');
+            await cache.set('lesson-123', 'reserved');
             expect(getCalls()).toEqual(2);
 
             // the cache works from then on, with no further read
-            const valueAfterConfig = await cache.get('job-123');
+            const valueAfterConfig = await cache.get('lesson-123');
             const keysAfterConfig = await cache.keys();
             const callsAfterConfig = getCalls();
-            expect(valueAfterConfig).toEqual('queued');
-            expect(keysAfterConfig).toEqual(['job-123']);
+            expect(valueAfterConfig).toEqual('reserved');
+            expect(keysAfterConfig).toEqual(['lesson-123']);
             expect(existsSync(scratchPath)).toEqual(true);
             expect(callsAfterConfig).toEqual(2);
 
@@ -468,7 +468,7 @@ describe('lazy directory — public contract acceptance', () => {
         then(
           'the directory is read once, on the first op, and values round-trip through the real adapter',
           async () => {
-            // a getter that reads the bucket, as svc-jobs reads it from ssm. real s3, per
+            // a getter that reads the bucket, as surf-school-app reads it from ssm. real s3, per
             // rule.forbid.acceptance.mocks; the keyrack unlock that precedes the suite supplies the creds
             const { getter, getCalls } = genCountedGetter({
               steps: [
@@ -647,7 +647,7 @@ describe('lazy directory — public contract acceptance', () => {
   });
 
   given(
-    '[g001][i001][o7] the svc-jobs wrap: a procedure wrapped at module scope, whose config arrives later',
+    '[g001][i001][o7] the surf-school-app wrap: a procedure wrapped at module scope, whose config arrives later',
     () => {
       when(
         '[t0] calls run before the config arrives, then two calls after',
@@ -655,7 +655,7 @@ describe('lazy directory — public contract acceptance', () => {
           then(
             'the early calls fail loud on one read, then the procedure runs once and caches',
             async () => {
-              // wrap a procedure at "module scope", as svc-jobs does. withSimpleCacheOnDisk is
+              // wrap a procedure at "module scope", as surf-school-app does. withSimpleCacheOnDisk is
               // withSimpleCacheAsync over createCache; it is composed here by hand, since the published
               // with-simple-cache pins its own copy of this package and would test that copy instead
               const scratchPath = getScratchPath();
@@ -669,15 +669,15 @@ describe('lazy directory — public contract acceptance', () => {
                   },
                 ],
               });
-              const jobCalls = { count: 0 }; // .note = deliberate mutation: the count is the observation
-              const getJob = async (input: { id: string }) => {
-                jobCalls.count += 1;
-                return { id: input.id, status: 'queued' };
+              const lessonCalls = { count: 0 }; // .note = deliberate mutation: the count is the observation
+              const getSurfLesson = async (input: { id: string }) => {
+                lessonCalls.count += 1;
+                return { id: input.id, status: 'reserved' };
               };
-              const getJobCached = withSimpleCacheAsync(getJob, {
+              const getSurfLessonCached = withSimpleCacheAsync(getSurfLesson, {
                 cache: createCache({ directory: getter }),
                 serialize: {
-                  key: (input: { id: string }) => `job-${input.id}`,
+                  key: (input: { id: string }) => `lesson-${input.id}`,
                   value: (output: { id: string; status: string }) =>
                     JSON.stringify(output),
                 },
@@ -691,8 +691,8 @@ describe('lazy directory — public contract acceptance', () => {
 
               // two concurrent calls before config arrives share one failed read, each fails loud
               const errors = await Promise.all([
-                getError(getJobCached({ id: '123' })),
-                getError(getJobCached({ id: '456' })),
+                getError(getSurfLessonCached({ id: '123' })),
+                getError(getSurfLessonCached({ id: '456' })),
               ]);
               errors.forEach((error) => {
                 expect(error.message).toContain(
@@ -703,15 +703,15 @@ describe('lazy directory — public contract acceptance', () => {
 
               // config arrives; the next call reads, computes, and caches
               config.cachePath = scratchPath;
-              const jobFirst = await getJobCached({ id: '123' });
-              const jobSecond = await getJobCached({ id: '123' });
-              expect(jobFirst).toEqual({ id: '123', status: 'queued' });
-              expect(jobSecond).toEqual({ id: '123', status: 'queued' });
-              expect({ jobFirst, jobSecond }).toMatchSnapshot();
+              const lessonFirst = await getSurfLessonCached({ id: '123' });
+              const lessonSecond = await getSurfLessonCached({ id: '123' });
+              expect(lessonFirst).toEqual({ id: '123', status: 'reserved' });
+              expect(lessonSecond).toEqual({ id: '123', status: 'reserved' });
+              expect({ lessonFirst, lessonSecond }).toMatchSnapshot();
 
               // one read since the config arrived, and the second call was a cache hit
               expect(getCalls()).toEqual(2);
-              expect(jobCalls.count).toEqual(1);
+              expect(lessonCalls.count).toEqual(1);
             },
           );
         },

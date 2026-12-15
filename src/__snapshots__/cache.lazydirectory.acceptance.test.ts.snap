@@ -7,7 +7,7 @@ to fix: give \`{ local: { path } }\` or \`{ cloud: { path, via } }\`; the next g
 `;
 
 exports[`lazy directory — public contract acceptance given: [case3] a getter whose first read rejects and whose second read succeeds when: [t0] the first op runs, then the next then: the first op fails loud with its cause, and the next op reads again and works 1`] = `
-"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param /svc-jobs/cache-bucket not found.
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param /surf-school-app/cache-bucket not found.
 this happens when the getter fails, most often as it reads config the environment cannot yet reach.
 to fix: make the getter's source reachable, or repair the getter; the next get or set reads the directory again."
 `;
@@ -41,7 +41,7 @@ to fix: pass a getter (\`directory: async () => ({ local: { path } })\`) so a la
 }
 `;
 
-exports[`lazy directory — public contract acceptance given: [case6] the svc-jobs lifecycle: a cache declared at load, whose config arrives later when: [t0] ops run before the config arrives, then after then: the early ops share one failed read, and the cache works once the config arrives 1`] = `
+exports[`lazy directory — public contract acceptance given: [case6] the surf-school-app lifecycle: a cache declared at load, whose config arrives later when: [t0] ops run before the config arrives, then after then: the early ops share one failed read, and the cache works once the config arrives 1`] = `
 {
   "callsAfterConfig": 2,
   "callsAtLoad": 0,
@@ -51,10 +51,10 @@ exports[`lazy directory — public contract acceptance given: [case6] the svc-jo
     "💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: cache path config absent.",
   ],
   "keysAfterConfig": [
-    "job-123",
+    "lesson-123",
   ],
   "localDirExists": true,
-  "valueAfterConfig": "queued",
+  "valueAfterConfig": "reserved",
 }
 `;
 
@@ -84,15 +84,15 @@ exports[`lazy directory — public contract acceptance given: [g001][i001][o3] a
 }
 `;
 
-exports[`lazy directory — public contract acceptance given: [g001][i001][o7] the svc-jobs wrap: a procedure wrapped at module scope, whose config arrives later when: [t0] calls run before the config arrives, then two calls after then: the early calls fail loud on one read, then the procedure runs once and caches 1`] = `
+exports[`lazy directory — public contract acceptance given: [g001][i001][o7] the surf-school-app wrap: a procedure wrapped at module scope, whose config arrives later when: [t0] calls run before the config arrives, then two calls after then: the early calls fail loud on one read, then the procedure runs once and caches 1`] = `
 {
-  "jobFirst": {
+  "lessonFirst": {
     "id": "123",
-    "status": "queued",
+    "status": "reserved",
   },
-  "jobSecond": {
+  "lessonSecond": {
     "id": "123",
-    "status": "queued",
+    "status": "reserved",
   },
 }
 `;

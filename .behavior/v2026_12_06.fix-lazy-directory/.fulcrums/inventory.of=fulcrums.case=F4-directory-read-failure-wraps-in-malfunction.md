@@ -11,7 +11,7 @@ B.
 
 - the wish asks the failure surface "with its cause" — a wrap that carries `cause` is the literal sense
 - an on-call engineer who meets `ssm unreachable` deep in a request cannot tell which cache, or that a cache was involved at all; the wrap names it and its hint names the fix
-- `MalfunctionError` (exit 1, retry may help) over `ConstraintError`: the svc-jobs cause is environmental, and F1 makes a retry real. the repo already builds errors from `helpful-errors` (`InvalidOnDiskCacheKeyError`, `throwDirectoryUnsupported`)
+- `MalfunctionError` (exit 1, retry may help) over `ConstraintError`: the surf-school-app cause is environmental, and F1 makes a retry real. the repo already builds errors from `helpful-errors` (`InvalidOnDiskCacheKeyError`, `throwDirectoryUnsupported`)
 
 ## .rework
 

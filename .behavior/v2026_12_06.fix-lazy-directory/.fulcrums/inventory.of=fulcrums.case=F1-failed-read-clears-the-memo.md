@@ -9,7 +9,7 @@
 
 B.
 
-- the svc-jobs cause is environmental (no region, ssm unreachable): transient by nature. A would turn one early request into a process-lifetime outage of the cache
+- the surf-school-app cause is environmental (no region, ssm unreachable): transient by nature. A would turn one early request into a process-lifetime outage of the cache
 - the wish's "once, and memoized" is met on the success path; it says naught of retry after failure
 - concurrent first ops still share one read (the memo keeps the in-flight promise until it settles)
 

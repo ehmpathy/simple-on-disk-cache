@@ -1,7 +1,7 @@
 // Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
 
 exports[`throwDirectoryReadFailure given: [case1] a getter that rejected with an Error when: [t0] the failure is thrown then: it names the cause and says the next op retries 1`] = `
-"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param /svc-jobs/cache-bucket not found.
+"💥 MalfunctionError: simple-on-disk-cache could not read its directory — the \`directory\` getter rejected: ssm param /surf-school-app/cache-bucket not found.
 this happens when the getter fails, most often as it reads config the environment cannot yet reach.
 to fix: make the getter's source reachable, or repair the getter; the next get or set reads the directory again."
 `;

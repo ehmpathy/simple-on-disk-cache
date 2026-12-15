@@ -14,12 +14,12 @@ const walkModuleScopeRecovery = async () => {
   log('== path 1: build at module scope, getter fails, then recovers ==');
   let calls = 0;
   let reachable = false;
-  const dir = path.join(scratch, 'svc-jobs');
+  const dir = path.join(scratch, 'surf-school-app');
   const cache = createCache({
     directory: async () => {
       calls += 1;
       if (!reachable)
-        throw new Error('ssm param /svc-jobs/cache-bucket not found');
+        throw new Error('ssm param /surf-school-app/cache-bucket not found');
       return { local: { path: dir } };
     },
   });

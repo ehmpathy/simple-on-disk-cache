@@ -13,13 +13,15 @@ describe('throwDirectoryReadFailure', () => {
   given('[case1] a getter that rejected with an Error', () => {
     when('[t0] the failure is thrown', () => {
       then('it names the cause and says the next op retries', async () => {
-        const cause = new Error('ssm param /svc-jobs/cache-bucket not found');
+        const cause = new Error(
+          'ssm param /surf-school-app/cache-bucket not found',
+        );
         const error = await getError(() =>
           throwDirectoryReadFailure({ kind: 'getter', cause }),
         );
         expect(error).toBeInstanceOf(MalfunctionError);
         expect(error.message).toContain(
-          'the `directory` getter rejected: ssm param /svc-jobs/cache-bucket not found.',
+          'the `directory` getter rejected: ssm param /surf-school-app/cache-bucket not found.',
         );
         expect(error.message).toContain(
           'the next get or set reads the directory again',

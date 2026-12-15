@@ -194,7 +194,7 @@ export const getOneAwsSsoProfileFromEnv = (
  *         in ONE call — the single entrypoint both jest envs use for credential setup.
  * .why  = a jest env must not hand-roll the keyrack.source -> set ACCESS -> static-cred export
  *         sequence inline; that spreads one concern across every env and drifts between them. this is
- *         the org `useKeyrack` convention (svc-jobs / svc-notifications), so a consumer reads one
+ *         the org `useKeyrack` convention, shared across its service repos, so a consumer reads one
  *         line rather than re-derives the sequence. it composes the injectable leaves above, so this
  *         repo's test-coverage standard holds — the failure + all-clear paths stay clamped, unlike a
  *         verbatim inline port.
